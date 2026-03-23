@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+
+/* Layout */
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #553a11;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #553a11;
+    color: white;
+}
+
+/* Sections */
+h2 {
+    margin-bottom: 10px;
+    color: #553a11;
+}
+
+/* Grid */
+.grid {
+    display: flex;
+    gap: 40px;
+}
+
+.grid div {
+    flex: 1;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #553a11;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #3d290c;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+.socials a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .grid {
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-direction: column;
+    }
+}
